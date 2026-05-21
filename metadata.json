@@ -1,0 +1,6 @@
+{
+  "name": "Social Video Downloader",
+  "description": "An SEO-optimized, highly accessible downloader tool for Instagram and Facebook posts, reels, stories, and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
